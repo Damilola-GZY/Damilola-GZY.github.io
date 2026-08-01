@@ -152,21 +152,16 @@ footer {
     color: #ffffff;
 }
 
-footer a {
+footer p1 {
     color: var(--accent-color);
     text-decoration: none;
     font-weight: bold;
 }
   
-p#domain::after {
-content: "\40gmail.com";
-}
-span#name::before {
-content: "damilola.smartwork";
-}
-span#blocker {
-display: none;
-}
+  /* The link looks normal to humans but contains zero email data */
+  .block::before {
+    content: "damilola" "." "smartwork" "@" "gmail" "." "com";
+  }
 
 .small-text {
     font-size: 0.8rem;
