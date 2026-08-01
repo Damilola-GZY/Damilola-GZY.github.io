@@ -25,11 +25,11 @@ body {
 .container {
     max-width: 1000px;
     margin: 0 auto;
-    padding: 0 20px;
+    padding: 10px 30px;
 }
 
 .section {
-    padding: 60px 0;
+    padding: 60px 10px;
 }
 
 h1, h2, h3, h4 {
@@ -108,7 +108,7 @@ h3 {
     background: var(--bg-card);
     padding: 25px;
     border-radius: var(--radius);
-    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    box-shadow: 0 4px 6px rgba();
     border: 1px solid #e2e8f0;
 }
 
@@ -126,6 +126,13 @@ h3 {
 /* Skills List */
 .skills-list {
     list-style: none;
+}
+
+.skills {
+  padding: 10px;
+}
+.focus {
+  padding: 30px;
 }
 
 .skills-list li {
