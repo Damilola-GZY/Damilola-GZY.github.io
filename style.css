@@ -132,7 +132,8 @@ h3 {
   padding: 10px;
 }
 .focus {
-  padding: 30px;
+    padding: 100px 100px;
+    text-align: left;
 }
 
 .skills-list li {
